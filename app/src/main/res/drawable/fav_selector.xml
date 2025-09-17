@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- When clicked/checked → filled orange heart -->
+    <item android:drawable="@drawable/baseline_favorite_24" android:state_checked="true" android:tint="@color/active"/>
+
+    <!-- Default → outlined orange heart -->
+    <item android:drawable="@drawable/outline_favorite_24" android:tint="@color/active"/>
+</selector>

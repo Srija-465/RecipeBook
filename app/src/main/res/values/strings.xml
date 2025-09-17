@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MyRecipeBook</string>
+    <string name="add_new_recipe_text">Add New Recipe</string>
+    <string name="home">Home</string>
+    <string name="add_recepie">Add Recepie</string>
+    <string name="favorites">Favorites</string>
+    <string name="creamy_pasta_carbonara">Creamy Pasta Carbonara</string>
+</resources>

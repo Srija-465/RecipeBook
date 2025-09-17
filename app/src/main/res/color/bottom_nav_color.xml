@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active Item (Home selected) -->
+    <item android:color="#FF5722" android:state_checked="true"/>
+    <!-- Inactive Items -->
+    <item android:color="#757575" android:state_checked="false"/>
+</selector>
